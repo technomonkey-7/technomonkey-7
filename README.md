@@ -1,6 +1,6 @@
 # Hi, I'm Arda Çankaya 👋
 
-Computer engineering student at **Politecnico di Torino**, based in Turin, Italy.
+Computer engineering student at **Politecnico di Torino**, living in Türkiye and studying in Turin.
 I design, build, and ship mobile apps, AI tools, and systems software.
 
 [![Website](https://img.shields.io/badge/ardacankaya.me-111111?style=flat&logo=safari&logoColor=white)](https://ardacankaya.me)
@@ -47,11 +47,11 @@ I design, build, and ship mobile apps, AI tools, and systems software.
 ### 🌌 Recognition & Robotics
 
 - **NASA Space Apps Challenge** *(Two-time Awardee & Global Nominee)*
-  - **BioSearchX (2025):** *1st Place (Turin)* · *Argotec SpacePark Award* · *Global Honorable Mention (Top ~1% of 57,000+ participants)* — Search and knowledge-graph tool for indexing and querying aerospace and space biology literature.
+  - **BioSearchX (2025):** *1st Place (Turin)* · *Argotec SpacePark Award* · *Global Honorable Mention (one of 23 worldwide)* — Search and knowledge-graph tool for indexing and querying aerospace and space biology literature.
   - **Planetary Tourism Office (2023):** *2nd Place (Konya)* · *Global Nominee* — Interactive space tourism and celestial itinerary web app for science education.
 
 - **FIRST Robotics Competition (FRC)**
-  - Lead Mentor for **GİRO & Odyssey #11371** (2026 semifinals & Team Spirit Award); Co-Founder and Co-Captain of **Puhu #9187** (TEKNOFEST Robolig Finalist, Top 20 of ~450).
+  - Lead Mentor for **GİRO & Odyssey #11371** (2026 Team Spirit Award, reached the playoffs); Co-Founder and Co-Captain of **Puhu #9187** (TEKNOFEST Robolig Finalist, Top 20 of ~450).
 
 ---
 
@@ -74,5 +74,5 @@ I design, build, and ship mobile apps, AI tools, and systems software.
 ---
 
 <p align="center">
-  <sub>📍 Turin, Italy &nbsp;·&nbsp; <a href="https://ardacankaya.me">ardacankaya.me</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arda-cankaya/">LinkedIn</a></sub>
+  <sub>📍 Türkiye / Turin, Italy &nbsp;·&nbsp; <a href="https://ardacankaya.me">ardacankaya.me</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arda-cankaya/">LinkedIn</a></sub>
 </p>
